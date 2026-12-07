@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR CC0-1.0
 // Example: show a six-colour picture on Topwin's TWE0368NW58-CNG-A0
 // (3.68", 528 x 792, E Ink Spectra 6, UC8279E) with an ESP32 and a
 // DESPI-C02 adapter. See README.md for the wiring, the settings and how to
@@ -8,7 +9,7 @@
 // normal), switch the panel off. The picture stays without power. Then the
 // ESP32 sleeps too; press its reset button (EN) to draw again.
 //
-// License: MIT (see README.md).
+// License: MIT OR CC0-1.0, your choice (see README.md).
 
 #include <esp_sleep.h>
 

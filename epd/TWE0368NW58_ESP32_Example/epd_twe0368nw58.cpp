@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR CC0-1.0
 #include "epd_twe0368nw58.h"
 
 #include <SPI.h>

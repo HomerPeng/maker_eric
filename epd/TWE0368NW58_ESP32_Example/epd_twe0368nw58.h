@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR CC0-1.0
 // Minimal driver for Topwin's TWE0368NW58-CNG-A0: 3.68" E Ink Spectra 6
 // (black, white, yellow, red, blue, green), 528 x 792 pixels, UltraChip
 // UC8279E controller, 24-pin FPC. Tested on an ESP32 DevKit through a
@@ -16,7 +17,7 @@
 // at 2 bits per pixel (its own colour map) and is shown with its own
 // waveform, picked by the panel's temperature sensor.
 //
-// License: MIT (see README.md).
+// License: MIT OR CC0-1.0, your choice (see README.md).
 #pragma once
 
 #include <Arduino.h>

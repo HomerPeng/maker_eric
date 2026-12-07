@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT OR CC0-1.0
 """Convert any picture into image_data.h for the TWE0368NW58 example.
 
 The panel shows six colours (E Ink Spectra 6). This script
